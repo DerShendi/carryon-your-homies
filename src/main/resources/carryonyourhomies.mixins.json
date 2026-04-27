@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.dershendi.carryonyourhomies.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "StringTagVisitorMixin",
+    "CarriedEntityTurnMixin"
+  ],
+  "client": [
+    "PrincessCarryModelMixin",
+    "CarriedPlayerCameraMixin",
+    "PlayerModelAccessor",
+    "CloakCarryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
